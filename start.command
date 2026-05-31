@@ -15,15 +15,7 @@ if [ ! -d "client/node_modules" ]; then
     cd client && npm install && cd ..
 fi
 
-if [ ! -d "server/node_modules" ]; then
-    echo "📦 Installing server dependencies..."
-    cd server && npm install && cd ..
-fi
-
 echo "✅ Environment ready."
-echo "🌐 Launching Dashboard and Backend..."
+echo "🌐 Launching Dashboard..."
 
-# Run frontend and backend concurrently
-# Using & to run in background
-cd server && npm start & 
 cd client && npm run dev
